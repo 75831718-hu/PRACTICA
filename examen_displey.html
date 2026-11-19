@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración</title>
+
+    <link rel="stylesheet" href="estilo_examen.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- MENU LATERAL -->
+    <aside class="barra-lateral">
+
+        <div class="logo">GESTIÓN TI</div>
+        <div class="sublogo">Sistema de Administración</div>
+
+        <nav class="menu">
+            <a class="activo" href="#">⌂ Inicio</a>
+            <a href="#">♙ Usuarios</a>
+            <a href="#">▣ Equipos</a>
+            <a href="#">▤ Reportes</a>
+            <a href="#">⚙ Configuración</a>
+        </nav>
+
+        <div class="pie-lateral">
+            PANEL DE ADMINISTRACIÓN
+            <br>
+            Unidad de Tecnología e Informática
+        </div>
+
+    </aside>
+
+    <main class="contenido">
+
+        <header class="encabezado">
+
+            <div>
+                <h1>Panel de Administración</h1>
+
+                <div class="bienvenida">
+                    Bienvenido al sistema de gestión tecnológica
+                </div>
+            </div>
+
+            <div class="usuario">
+
+                <div class="circulo">U</div>
+
+                <div>
+                    <div>Administrador</div>
+
+                    <input
+                        class="campo-nombre"
+                        type="text"
+                        placeholder="Insertar aquí su nombre">
+                </div>
+
+            </div>
+
+        </header>
+
+        <h2 class="titulo-seccion">
+            Resumen general
+        </h2>
+
+        <p class="descripcion">
+            Detalle de los equipos informáticos registrados en el sistema.
+        </p>
+
+
+        <section class="tarjetas">
+
+            <article class="tarjeta">
+
+                <div class="icono">🖥️</div>
+
+                <div class="nombre-tarjeta">
+                    Total de equipos
+                </div>
+
+                <div class="numero">120</div>
+
+                <div class="detalle">
+                    Equipos registrados
+                </div>
+
+            </article>
+
+            <article class="tarjeta operativos">
+
+                <div class="icono">✔️</div>
+
+                <div class="nombre-tarjeta">
+                    Equipos operativos
+                </div>
+
+                <div class="numero">95</div>
+
+                <div class="detalle">
+                    En funcionamiento
+                </div>
+
+            </article>
+
+            <article class="tarjeta mantenimiento">
+
+                <div class="icono">🔧</div>
+
+                <div class="nombre-tarjeta">
+                    En mantenimiento
+                </div>
+
+                <div class="numero">15</div>
+
+                <div class="detalle">
+                    Requieren revisión
+                </div>
+
+            </article>
+            <article class="tarjeta obsoletos">
+
+                <div class="icono">♻️</div>
+                <div class="nombre-tarjeta">
+                    Equipos Obsoletos
+                </div>
+                <div class="numero">8</div>
+                <div class="detalle">
+                    Necesitan renovación
+                </div>
+            </article>
+            
+
+            <article class="tarjeta incidencias">
+                <div class="icono">⚠️</div>
+                <div class="nombre-tarjeta">
+                    Incidencias pendientes
+                </div>
+                <div class="numero">10</div>
+                <div class="detalle">
+                    Por atender
+                </div>
+            </article>
+
+
+        </section>
+
+        <h2 class="titulo-seccion">
+            Últimos equipos registrados
+        </h2>
+
+        <div class="tabla-contenedor">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Fecha de ingreso</th>
+                        <th>Equipo</th>
+                        <th>Área</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>EQ-001</td>
+                        <td>10/08/26</td>
+                        <td>Computadora Dell</td>
+                        <td>Administración</td>
+
+                        <td>
+                            <span class="estado verde">
+                                Operativo
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>EQ-002</td>
+                        <td>10/08/26</td>
+                        <td>Laptop HP</td>
+                        <td>Contabilidad</td>
+
+                        <td>
+                            <span class="estado naranja">
+                                Mantenimiento
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>EQ-003</td>
+                        <td>10/08/26</td>
+                        <td>Computadora Lenovo</td>
+                        <td>Informática</td>
+
+                        <td>
+                            <span class="estado verde">
+                                Operativo
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>EQ-004</td>
+                        
+                        <td>Impresora Epson</td>
+                        <td>Secretaría</td>
+
+                        <td>
+                            <span class="estado rojo">
+                                Pendiente
+                            </span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="pie">
+            @2026-Yesenia Espinoza Choquegonza
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

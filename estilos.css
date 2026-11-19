@@ -9,7 +9,7 @@
 body {
     font-family: Arial, sans-serif;
     background: #f2f4f8;
-    color: #9dcfd1;
+    color: #263131;
 }
 
 header {
@@ -47,7 +47,7 @@ nav a:hover {
 .boton {
     display: inline-block;
     background: #e7a9f7;
-    color: #222;
+    color: #e98282;
     padding: 10px 16px;
     margin-top: 12px;
     border-radius: 6px;

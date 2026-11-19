@@ -1,0 +1,72 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef0f5;
+    padding: 20px;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Encabezado */
+thead {
+    background: #203f8b;
+    color: white;
+}
+
+th {
+    padding: 18px;
+    font-size: 16px;
+}
+
+/* Filas */
+td {
+    padding: 17px;
+    font-size: 16px;
+    color: #45505e;
+    border-bottom: 1px solid #a6c9ce;
+}
+
+tbody tr:hover {
+    background: #f7f9fc;
+}
+
+/* Estados */
+.estado {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.operativo {
+    background: #d9fbe7;
+    color: #267447;
+}
+
+.mantenimiento {
+    background: #ffedcf;
+    color: #94501d;
+}
+
+.pendiente {
+    background: #ffe0e0;
+    color: #a52b2b;
+}

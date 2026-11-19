@@ -1,0 +1,77 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    padding: 40px;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 100%;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.tarjeta .icono {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.tarjeta h2 {
+    font-size: 30px;
+    color: #26364a;
+    margin-bottom: 12px;
+}
+
+.tarjeta small {
+    color: #d8d5d5;
+    font-size: 12px;
+}
+
+.azul {
+    border-color: #2196d2;
+}
+
+.verde {
+    border-color: #13a58b;
+}
+
+.naranja {
+    border-color: #b9a184;
+}
+
+.rojo {
+    border-color: #a76c75;
+}
+
+@media (max-width: 900px) {
+    .contenedor {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+}
