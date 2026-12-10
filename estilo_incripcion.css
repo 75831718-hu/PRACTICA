@@ -1,0 +1,540 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+.header {
+    background-color: #003366;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #d8d3c5;
+}
+
+.btn-inscribete {
+    background-color: #e9e7e0;
+    color: #003366 !important;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(135deg, #ccebeb 0%, #003366 100%);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-principal {
+    display: inline-block;
+    background-color: #e7e2d0;
+    color: #003366;
+    text-decoration: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 5px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-principal:hover {
+    background-color: #f0ead9;
+    transform: scale(1.05);
+}
+
+.seccion-container {
+    padding: 60px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.seccion-container h2,
+.seccion-beneficios h2,
+.seccion-requisitos h2,
+.seccion-contacto h2,
+.seccion-ubicacion h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+
+.grid-carreras {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card-carrera {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    border-top: 5px solid #003366;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-carrera:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.icono-carrera {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card-carrera h3 {
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+.card-carrera p {
+    color: #555;
+    font-size: 14px;
+}
+
+.card-carrera details {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.card-carrera summary {
+    color: #003366;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.card-carrera details p {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #f0f4f8;
+    border-radius: 5px;
+}
+
+.seccion-beneficios {
+    background-color: #ffffff;
+    padding: 60px 5%;
+}
+
+.grid-beneficios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.card-beneficio {
+    background-color: #f8f9fa;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid #003366;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.icono-beneficio {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card-beneficio h3 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.card-beneficio p {
+    color: #555;
+    font-size: 14px;
+}
+
+.seccion-requisitos {
+    background-color: #e9ecef;
+    padding: 60px 5%;
+}
+
+.lista-requisitos {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.lista-requisitos ul {
+    list-style: none;
+}
+
+.lista-requisitos li {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    color: #444;
+}
+
+.lista-requisitos li::before {
+    content: "✔ ";
+    color: #003366;
+    font-weight: bold;
+}
+
+.btn-requisitos {
+    display: inline-block;
+    background-color: #003366;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.btn-requisitos:hover {
+    background-color: #00509d;
+}
+
+
+.seccion-proceso {
+    background-color: #e9ecef;
+    padding: 60px 0;
+}
+
+.grid-proceso {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.paso {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.numero {
+    background-color: #003366;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 auto 15px auto;
+}
+
+.paso h3 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.seccion-contacto {
+    background-color: white;
+    padding: 60px 5%;
+}
+
+.grid-contacto {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.info-contacto {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #003366;
+}
+
+.info-contacto h3 {
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+.info-contacto p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.info-contacto a {
+    color: #003366;
+    text-decoration: none;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.redes-sociales a {
+    background-color: #003366;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    background-color: #00509d;
+}
+
+.seccion-ubicacion {
+    background-color: #e9ecef;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.mapa {
+    max-width: 1000px;
+    margin: 30px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+}
+
+.footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin-bottom: 5px;
+}
+
+button,
+.btn-principal,
+.btn-inscribete,
+.btn-requisitos {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+@media (max-width: 1024px) {
+
+    .header {
+        padding: 10px 3%;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .grid-carreras {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-beneficios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-proceso {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .grid-proceso {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-contacto {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-beneficios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 375px) {
+
+    .header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .logo img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .seccion-container h2,
+    .seccion-beneficios h2,
+    .seccion-requisitos h2,
+    .seccion-contacto h2,
+    .seccion-ubicacion h2 {
+        font-size: 24px;
+    }
+
+    .grid-carreras {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .grid-beneficios {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-proceso {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-contacto {
+        grid-template-columns: 1fr;
+    }
+
+    .card-carrera {
+        padding: 20px;
+    }
+
+    .lista-requisitos {
+        padding: 15px;
+    }
+
+    .mapa iframe {
+        height: 250px;
+    }
+
+    .footer {
+        font-size: 12px;
+    }
+
+}

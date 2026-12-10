@@ -1,0 +1,18 @@
+.contenedor {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 10px;
+    padding: 20px;
+
+
+}
+
+.caja {
+
+    padding: 2em;
+    background: rgb(152, 190, 221);
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 2rem;
+}

@@ -1,0 +1,120 @@
+
+body {
+    font-family: Arial;
+}
+
+h2 {
+    color: darkred;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 110px 1fr 1fr;
+    grid-template-rows: 60px 310px 25px;
+    gap: 5px;
+    padding: 20px;
+
+    grid-template-areas:
+        "caja1 caja1 caja1"
+        "caja2 caja3 caja3"
+        "caja5 caja5 caja5";
+
+    background: #eef2f7;
+}
+
+.caja {
+    padding: 10px;
+    background: white;
+    color: #173e65;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.caja:nth-child(1) {
+    background: #173e65;
+    color: white;
+}
+
+.encabezado {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    font-weight: bold;
+    text-align: left;
+}
+
+.buscador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.buscador input {
+    width: 75%;
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+}
+
+.buscador button {
+    padding: 7px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.perfil {
+    text-align: right;
+    font-weight: bold;
+}
+
+.caja:nth-child(2) {
+    background: #1e293b;
+    color: white;
+}
+
+.caja:nth-child(4) {
+    background: #173e65;
+    color: white;
+    text-align: center;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+    margin-top: 15px;
+}
+
+.tarjeta {
+    padding: 15px;
+    background: royalblue;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.tarjeta:nth-child(2) {
+    background: #16a34a;
+}
+
+.tarjeta:nth-child(3) {
+    background: #ea580c;
+}
+
+.tarjeta:nth-child(4) {
+    background: #dc2626;
+}
+
+
+.actividades {
+    padding: 10px;
+    margin-top: 15px;
+    background: #eef2f7;
+    border-radius: 5px;
+}

@@ -1,0 +1,44 @@
+
+body {
+    font-family: "Times New Roman";
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 130px 1fr 130px;
+    grid-template-rows: 55px 110px 40px;
+    gap: 7px;
+    grid-template-areas:
+        "caja1 caja1 caja1"
+        "caja2 caja3 caja4"
+        "caja5 caja5 caja5";
+}
+
+.caja {
+    padding: 20px;
+    background: lightgray;
+    color: black;
+    font-size: 12px;
+}
+
+.caja:nth-child(1) {
+    background: navy;
+    color: white;
+}
+
+.caja:nth-child(2) {
+    background: lightblue;
+}
+
+.caja:nth-child(3) {
+    background: lightgray;
+}
+
+.caja:nth-child(4) {
+    background: lightgreen;
+}
+
+.caja:nth-child(5) {
+    background: black;
+    color: white;
+}
